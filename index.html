@@ -18,9 +18,6 @@
 
     /* QR V3: actual repository logos, intrinsic aspect ratios, no cropping. */
     .head-inner{direction:ltr}
-    .brand{justify-content:flex-start;min-width:0;flex:1 1 0}
-    .logo{object-position:left center}
-    .language-control{flex:0 0 auto}
     .site-foot{background:#fff;padding-block:24px 28px}
     .footer-brand{display:flex;justify-content:center;align-items:center;min-height:48px;margin:0 auto 16px;max-width:100%}
     .footer-logo{display:block;width:auto;height:auto;max-width:min(74%,260px);max-height:88px;object-fit:contain;object-position:center}
@@ -29,17 +26,14 @@
     .address-note{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
     .official-address{display:inline;unicode-bidi:isolate}
     @media(max-width:540px){
-      .brand{justify-content:flex-start;flex:1 1 0;min-height:0}
-      .language-control{justify-content:flex-end;align-self:center}
-      .language-control select{max-width:132px}
       .footer-logo{max-width:min(75%,220px);max-height:76px}
     }
-    @media(max-width:350px){.footer-logo{max-width:75%;max-height:70px}.language-control select{max-width:110px}}
+    @media(max-width:350px){.footer-logo{max-width:75%;max-height:70px}}
   </style>
 </head>
 <body>
   <header class="site-head"><div class="frame head-inner">
-    <div class="brand"><img class="logo" id="logo" src="logo.png" alt="伸榮産業株式会社" width="755" height="104" decoding="async"></div>
+    <div class="brand"><img class="logo" id="logo" src="logo.png" alt="伸榮産業株式会社" width="755" height="104"></div>
     <div class="language-control">
       <svg class="globe" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 6.5h14M5 17.5h14"/></svg>
       <label id="language-label" class="sr-only" for="language">言語</label>
@@ -54,7 +48,7 @@
     <div id="offices"></div>
     <noscript><div class="fallback"><p>公式サイトをご確認ください。 / Please visit our official website.</p><a href="https://www.s-shin-ei.co.jp">www.s-shin-ei.co.jp</a></div></noscript>
   </main>
-  <footer class="site-foot"><div class="frame"><div class="footer-brand"><img id="footer-logo" class="footer-logo" src="./logo2.png?v=5" alt="伸榮産業株式会社" decoding="async"></div><a id="footer-site" href="https://www.s-shin-ei.co.jp" target="_blank" rel="noopener noreferrer">公式サイトを見る</a><p id="foot" dir="ltr" class="bidi">伸榮産業株式会社</p></div></footer>
+  <footer class="site-foot"><div class="frame"><div class="footer-brand"><img id="footer-logo" class="footer-logo" src="./logo2.png" alt="伸榮産業株式会社" decoding="async"></div><a id="footer-site" href="https://www.s-shin-ei.co.jp" target="_blank" rel="noopener noreferrer">公式サイトを見る</a><p id="foot" dir="ltr" class="bidi">伸榮産業株式会社</p></div></footer>
   <script src="data.js?v=3"></script>
   <script>
 /* 会社情報・住所・電話番号の正本は data.js。住所は地図検索用の日本語表記を保持。 */
